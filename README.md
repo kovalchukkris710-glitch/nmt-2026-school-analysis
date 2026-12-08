@@ -11,7 +11,7 @@
 
 У межах проєкту реалізовано повний цикл аналітичної роботи: підготовку та очищення даних, інтеграцію незалежних джерел, побудову SQL-пайплайну, розрахунок аналітичних показників, контроль якості даних та створення інтерактивних дашбордів.
 
-**[Переглянути інтерактивні дашборди в Tableau Public](https://public.tableau.com:9443/views/Schools_final/sheet0?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+**[Переглянути інтерактивні дашборди в Tableau Public](https://public.tableau.com/views/Schools_final/sheet0)**
 
 ---
 
@@ -104,7 +104,7 @@
 
 Для розрахунку регіональних середніх балів застосовується зважування за кількістю зарахованих результатів.
 
-**[Відкрити інтерактивні дашборди](https://public.tableau.com:9443/views/Schools_final/sheet0?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+**[Відкрити інтерактивні дашборди](https://public.tableau.com/views/Schools_final/sheet0)**
 
 ---
 
